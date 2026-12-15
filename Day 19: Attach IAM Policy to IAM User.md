@@ -6,7 +6,7 @@ The Nautilus DevOps team has been creating a couple of services on AWS cloud. Th
 
 An IAM user named iamuser_siva and a policy named iampolicy_siva already exist. Attach the IAM policy iampolicy_siva to the IAM user iamuser_siva.
 
-## Intro
+## Overview
 Studi kasus ini berfokus pada cara menghubungkan (attach) IAM Policy yang sudah ada ke IAM User yang sudah ada
 
 ## Langkah Pengerjaan
