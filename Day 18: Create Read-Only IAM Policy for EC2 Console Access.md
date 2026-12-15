@@ -4,7 +4,7 @@ When establishing infrastructure on the AWS cloud, Identity and Access Managemen
 
 Create an IAM policy named iampolicy_javed in us-east-1 region, it must allow read-only access to the EC2 console, i.e this policy must allow users to view all instances, AMIs, and snapshots in the Amazon EC2 console.
 
-## Intro
+## Overview
 ### AWS Identity Access Management (IAM) Policy
 IAM policy adalah sekumpulan aturan dalam bentuk JSON yang mengatur siapa yang memiliki hak akses untuk melakukan tindakan tertentu pada sumber daya AWS *(who can do what on which AWS resources)*.
 
