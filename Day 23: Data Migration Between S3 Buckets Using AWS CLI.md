@@ -13,7 +13,7 @@ As a member of the Nautilus DevOps Team, your task is to perform the following:
 > Ensure Data Consistency: Ensure that both buckets have the same data. <br>
 > Use AWS CLI: Use the AWS CLI to perform the creation and data migration tasks.
 
-## INTRO
+## Overview
 Sebagai bagian dari proyek migrasi data di tim DevOps Nautilus, tugas ini berfokus pada pemindahan seluruh objek dari bucket Amazon S3 yang sudah ada ke bucket baru menggunakan **AWS CLI**. Selain membuat bucket tujuan yang bersifat privat, proses ini juga menekankan sinkronisasi data yang akurat serta verifikasi agar tidak ada data yang hilang atau terlewat.
 
 ## Langkah pengerjaan
