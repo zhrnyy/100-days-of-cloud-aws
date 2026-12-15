@@ -9,7 +9,7 @@ The Nautilus DevOps team is currently working on setting up a simple application
 5) The ALB should route traffic on port **80** to port **80** of the `devops-ec2` instance.
 6) Make appropriate changes in the default security group attached to the EC2 instance if necessary.
 
-## Intro
+## Overview
 Pada challenge ini, kita membuat **Application Load Balancer (ALB)** bernama devops-alb sebagai gerbang lalu lintas di depan instance EC2 `devops-ec2` yang menjalankan server web Nginx. Fokus utamanya adalah menghubungkan akses publik **HTTP (port 80)** ke target group `devops-tg` sekaligus mengatur security group (devops-sg dan default security group milik EC2) agar alur komunikasi jaringan berjalan aman dan tepat sasaran.
 
 ### Apa itu Application Load Balancer (ALB)?
